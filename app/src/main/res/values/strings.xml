@@ -1,0 +1,146 @@
+<resources>
+    <string name="app_name">TapPulse</string>
+    <string name="accessibility_service_label">TapPulse Auto-Tapper</string>
+    <string name="accessibility_service_summary">Performs automatic screen taps at your chosen spots</string>
+    <string name="accessibility_service_description">TapPulse uses Accessibility only to dispatch automatic taps at the screen spots you choose and, if you lock a target app, to check the active app package name so tapping stops when you leave or a popup opens. It never reads screen text, keystrokes, or personal data.</string>
+
+    <string name="status_ready">READY</string>
+    <string name="status_tapping">TAPPING</string>
+    <string name="status_resting">RESTING</string>
+    <string name="status_bubble_active">BUBBLE ON</string>
+    <string name="status_setup_needed">SETUP NEEDED</string>
+
+    <string name="hero_subtitle">Aim multiple spots, set each rate and rest timer, and tap the bubble anytime to stop.</string>
+
+    <string name="action_show_bubble">Show Floating Bubble</string>
+    <string name="action_hide_bubble">Hide Floating Bubble</string>
+    <string name="action_stop_tapping">Stop Session</string>
+    <string name="action_share_app">Share APK</string>
+    <string name="cd_share_app">Share TapPulse APK to Google Drive or another app</string>
+    <string name="action_enable">Enable</string>
+    <string name="action_allow">Allow</string>
+    <string name="action_enabled">Ready</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_add_spot">Add Spot</string>
+    <string name="action_pick_crosshair">Aim on Screen</string>
+    <string name="action_start_tapping">Start Tapping</string>
+    <string name="action_done">Done</string>
+
+    <string name="section_permissions">Required Setup</string>
+    <string name="perm_overlay_title">Display over other apps</string>
+    <string name="perm_overlay_desc">Lets the draggable bubble, setup window, and numbered targets float on top.</string>
+    <string name="perm_accessibility_title">Accessibility tap service</string>
+    <string name="perm_accessibility_desc">Dispatches real screen taps where you aim. Does not read screen content.</string>
+    <string name="perm_notifications_title">Control notification</string>
+    <string name="perm_notifications_desc">Keeps the bubble running reliably with a live timer and Stop button.</string>
+
+    <string name="section_config">Tap Spots</string>
+    <string name="label_taps_per_second">Taps per second range</string>
+    <string name="label_random_delay_hint">Taps one spot after another, waiting a random gap inside its range before the next.</string>
+    <string name="label_min">MIN</string>
+    <string name="label_max">MAX</string>
+    <string name="label_target_location">Target preview</string>
+    <string name="label_target_hint">Drag any numbered spot inside the preview, or aim directly over your screen.</string>
+    <string name="label_show_target_dot">Show numbered target rings while tapping</string>
+
+    <string name="section_timer">Auto-Stop &amp; Rest Timer</string>
+    <string name="label_timer_enable">Enable session timer</string>
+    <string name="label_run_duration">Tap for (minutes)</string>
+    <string name="label_rest_duration">Rest in between (minutes)</string>
+    <string name="label_timer_stop_only">Taps for %1$d min, then stops automatically.</string>
+    <string name="label_timer_cycle">Taps %1$d min, rests %2$d min, then repeats.</string>
+    <string name="label_timer_continuous">Runs continuously until you tap the bubble to stop.</string>
+
+    <string name="section_how_it_works">How it works</string>
+    <string name="step_drag">1. Drag the floating bubble wherever it stays out of your way.</string>
+    <string name="step_configure">2. Tap the bubble to add spots, adjust each rate, aim all spots, or set a rest timer.</string>
+    <string name="step_stop">3. While tapping or resting, tap the bubble once to stop immediately.</string>
+
+    <string name="section_test_pad">Tap Test Pad</string>
+    <string name="test_pad_hint">Aim here to verify your tap rate and random gaps live</string>
+    <string name="label_total_taps">TAPS</string>
+    <string name="label_measured_tps">MEASURED TPS</string>
+    <string name="label_last_gap">LAST GAP</string>
+
+    <string name="notif_channel_name">Floating Bubble Service</string>
+    <string name="notif_channel_desc">Shows live status, rest countdown, and quick stop control while TapPulse is active.</string>
+    <string name="notif_title_idle">TapPulse bubble is active</string>
+    <string name="notif_title_tapping">Tapping %1$d spot(s)</string>
+    <string name="notif_title_resting">Resting • resumes in %1$s</string>
+    <string name="notif_text_idle">Tap the floating bubble to configure spots, rates, and timer.</string>
+    <string name="notif_text_tapping_continuous">%1$d total taps • Tap bubble or Stop to pause.</string>
+    <string name="notif_text_tapping_timer">%1$s left • %2$d total taps • Tap bubble to stop.</string>
+    <string name="notif_text_resting">Cycle %1$d complete • Tap bubble or Stop to cancel.</string>
+
+    <string name="cd_hero_banner">Precision pulsing target rings background</string>
+    <string name="cd_floating_bubble">TapPulse floating bubble</string>
+    <string name="cd_close_panel">Close control window</string>
+    <string name="cd_decrease_tps">Decrease taps per second</string>
+    <string name="cd_increase_tps">Increase taps per second</string>
+    <string name="cd_screen_preview">Interactive screen preview to position tap spots</string>
+    <string name="cd_delete_spot">Remove tap spot</string>
+
+    <string name="disclosure_title">Accessibility API Disclosure</string>
+    <string name="disclosure_body_purpose">TapPulse requests Android\'s AccessibilityService API only to perform automatic tap gestures at the screen spots, rates, and schedules you explicitly configure, and to check the active app\'s package name so tapping stops if you leave your chosen app.</string>
+    <string name="disclosure_no_screen_read">Does NOT read screen text, passwords, notifications, or keystrokes (window content access is disabled).</string>
+    <string name="disclosure_no_data_collection">Does NOT collect, store, or share personal or sensitive data. TapPulse works 100% offline with no internet permission.</string>
+    <string name="disclosure_body_control">Tap \"Agree &amp; Continue\" to open Accessibility Settings and enable TapPulse Auto-Tapper. You can turn it off anytime.</string>
+    <string name="action_agree_continue">Agree &amp; Continue</string>
+    <string name="action_decline">Decline</string>
+    <string name="action_view_disclosure">Review Accessibility Disclosure</string>
+
+    <string name="section_privacy">Privacy &amp; Permissions</string>
+    <string name="privacy_summary_body">TapPulse runs 100% locally on your device with zero ads, zero analytics, and no internet access. Your spot positions and timer preferences stay only on this phone.</string>
+    <string name="privacy_not_accessibility_tool">Note: TapPulse is a user-initiated automation utility, not a disability-assistive tool.</string>
+    <string name="perm_accessibility_hint">Tap Enable to review the Accessibility disclosure, then turn on TapPulse Auto-Tapper in Settings.</string>
+
+    <string name="section_target_app">Target App Lock</string>
+    <string name="label_target_app_any_desc">Any app allowed. Pick one so tapping stops automatically if you leave or a popup opens.</string>
+    <string name="label_target_app_locked">Only taps inside %1$s. Stops if you leave or a popup/notification opens.</string>
+    <string name="action_choose_app">Choose App</string>
+    <string name="action_change_app">Change</string>
+    <string name="action_open_app">Open</string>
+    <string name="action_close">Close</string>
+    <string name="dialog_pick_app_title">Choose Target App</string>
+    <string name="hint_search_apps">Search installed apps…</string>
+    <string name="label_any_app_option">Any app (no restriction)</string>
+    <string name="label_any_app_sub">Tapping runs regardless of which app is open.</string>
+    <string name="label_no_apps_found">No matching apps found.</string>
+    <string name="label_self_app_note">%1$s • This app (Test Pad)</string>
+    <string name="cd_clear_target_app">Clear target app lock</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_dismiss_notice">Dismiss stop notice</string>
+
+    <string name="title_settings">Settings</string>
+    <string name="cd_open_settings">Open Settings</string>
+    <string name="cd_back">Go back</string>
+    <string name="section_behavior">Display &amp; Behavior</string>
+    <string name="label_tap_order_title">Tap order</string>
+    <string name="label_tap_order_desc">Sequential — Spot 1 → Spot 2 → Spot 3… each waits its random gap before the next.</string>
+    <string name="section_app_sharing">App &amp; Sharing</string>
+    <string name="label_share_apk_row">Share TapPulse APK</string>
+    <string name="label_share_apk_desc">Export the installed APK to Google Drive or another app.</string>
+    <string name="label_setup_banner">Finish setup (%1$d/2) to enable bubble and auto-tapping.</string>
+    <string name="action_setup">Setup</string>
+    <string name="label_more_in_settings">Timer, Test Pad, Permissions &amp; Privacy</string>
+    <string name="label_stat_spots">SPOTS</string>
+    <string name="label_stat_app_lock">APP LOCK</string>
+    <string name="label_stat_timer">TIMER</string>
+
+    <string name="onboarding_overlay_title">Allow floating bubble</string>
+    <string name="onboarding_overlay_desc">Lets TapPulse draw the draggable bubble, setup window, and numbered target rings on top of your apps.</string>
+    <string name="onboarding_overlay_how">In Settings, turn on Display over other apps for TapPulse, then come right back.</string>
+    <string name="onboarding_overlay_cta">Open Overlay Settings</string>
+
+    <string name="onboarding_accessibility_title">Enable tap service</string>
+    <string name="onboarding_accessibility_desc">Required so TapPulse can perform taps where you aim and stop if you leave your chosen app.</string>
+    <string name="onboarding_accessibility_how">Tap Agree &amp; Continue to open Accessibility Settings, pick TapPulse Auto-Tapper, and switch it on.</string>
+    <string name="onboarding_accessibility_restricted">Can\'t toggle it on Android 13+? Open App Info → ⋮ → Allow restricted settings.</string>
+
+    <string name="onboarding_notif_title">Stay in control</string>
+    <string name="onboarding_notif_desc">Shows a live countdown timer and instant Stop button in your notification shade while tapping runs.</string>
+    <string name="onboarding_notif_cta">Allow Notifications</string>
+
+    <string name="action_skip_for_now">Skip for now</string>
+    <string name="onboarding_step_label">STEP %1$d OF %2$d</string>
+</resources>

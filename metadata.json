@@ -1,0 +1,6 @@
+{
+  "name": "TapPulse",
+  "description": "Floating bubble auto-tapper with draggable target crosshair and customizable taps-per-second controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
