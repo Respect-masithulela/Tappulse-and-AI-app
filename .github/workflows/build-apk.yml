@@ -1,0 +1,72 @@
+name: Build TapPulse APK
+
+on:
+  push:
+    branches:
+      - main
+      - master
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-apk:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Install Android SDK 37 if missing
+        run: |
+          yes | sdkmanager --licenses > /dev/null || true
+          sdkmanager "platforms;android-37" "build-tools;36.0.0" || sdkmanager "platforms;android-36" || true
+
+      - name: Ensure debug keystore exists
+        run: |
+          if [ ! -f debug.keystore ]; then
+            keytool -genkeypair -v \
+              -keystore debug.keystore \
+              -storepass android \
+              -alias androiddebugkey \
+              -keypass android \
+              -keyalg RSA \
+              -keysize 2048 \
+              -validity 10000 \
+              -dname "CN=Android Debug,O=Android,C=US"
+          fi
+
+      - name: Ensure Gradle wrapper is executable
+        run: chmod +x gradlew
+
+      - name: Build TapPulse Debug APK
+        run: ./gradlew assembleDebug --no-daemon
+
+      - name: Copy APK to TapPulse.apk
+        run: |
+          cp app/build/outputs/apk/debug/app-debug.apk TapPulse.apk
+
+      - name: Upload TapPulse.apk as Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: TapPulse-APK
+          path: TapPulse.apk
+
+      - name: Publish TapPulse.apk to Latest Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: latest
+          name: TapPulse Latest Build
+          body: Automatically built from commit ${{ github.sha }}. Download **TapPulse.apk** below to install on your phone.
+          files: TapPulse.apk
+          make_latest: true
